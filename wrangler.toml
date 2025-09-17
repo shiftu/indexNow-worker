@@ -1,0 +1,10 @@
+name = "indexNow-worker"
+main = "indexNow-worker.js"
+compatibility_date = "2025-09-17"
+
+# Uncomment and set your account id and other fields when deploying
+# account_id = "your-cloudflare-account-id"
+# type = "javascript"
+# workers_dev = true
+# route = ""
+# zone_id = ""
